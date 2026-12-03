@@ -1,0 +1,15 @@
+{
+  "student": "Мотрич Ерофей",
+  "age": 18,
+  "modules": [
+    "html",
+    "git bash",
+    "git"
+  ],
+  "deploy": {
+    "group": "И12-25-9А",
+    "path": "it11_26_9b/student",
+    "host": "45.147.178.218"
+  },
+  "generatedAt": "2026-12-03T08:46:59.260Z"
+}
